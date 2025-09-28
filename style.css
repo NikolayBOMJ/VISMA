@@ -1,0 +1,148 @@
+header{
+    margin: 20px;
+}
+
+.hero {
+    background-image: url(images/hamburg-port-zakat.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    padding: 100px 0;
+
+}
+.nav-link {
+    color: black;
+    font-size: 25px;
+}
+.card-sector {
+    padding: 10px;
+}
+
+.hero-card {
+    height: 250px;
+    background-color: #5db7de;;
+    border: 2px;
+    border-color: #5db7de;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: space-between;
+    padding: 30px 35px;
+
+}
+.hero-card-purple {
+    height: 250px;
+    background-color: #3d348b;
+    border: 2px;
+    border-color: #5db7de;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: space-between;
+    padding: 30px 35px;
+    color: white;
+}
+
+.service{
+    padding: 50px 0;
+}
+
+.video {
+    background-image: url(images/istockphoto-968819844-612x612.jpg);
+    background-repeat: no-repeat;
+    height: 300px;
+    width:  100%;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.about{
+    padding: 50px 0;
+}
+
+
+h2 {
+    font-size: 19px;
+}
+
+.card {
+    border: 0px;
+
+}
+
+.news {
+    padding: 0 0 50px;
+}
+
+.about-card{
+    height: 250px;
+    background-color: #5db7de;;
+    border: 2px;
+    border-color: #5db7de;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: space-between;
+    padding: 30px 35px;
+}
+
+.ImageNews {
+    border-radius: 30px;
+}
+
+.news-top {
+    margin-bottom: 60px;
+    margin-top: 60px;
+}
+
+
+.SectorFooterOne {
+    background-color: #8077ce;
+    color: white;
+    padding: 40px;
+}
+
+.SectorFooterTwo {
+    background-color:  #6b669d;
+    color: white;
+    font-size: 16px;
+     padding: 20px;
+     
+}
+
+h5 {
+     text-align: center;
+     font-size: 30px;
+}
+
+
+h6 {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.512);
+}
+
+h3 {
+    font-size: 19px;
+    margin-bottom: 30px;
+
+}
+
+
+
+.Hero-button{
+    color: white;
+}
+
+a{
+    color: white;
+}
+
+.bg-body-tertiary{
+    background: none !important;
+} 
